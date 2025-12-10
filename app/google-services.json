@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "397358133624",
+    "project_id": "tap-the-letter---pova",
+    "storage_bucket": "tap-the-letter---pova.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:397358133624:android:3645e5532eeba6b2d3188d",
+        "android_client_info": {
+          "package_name": "com.pova.tap.letter.challenge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrRSyOYl52_yOO6KHaag3l5SMJbbrWno0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
