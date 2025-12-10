@@ -13,4 +13,5 @@
     <color name="mainTextColor">#AC5C29</color>
     <color name="unselected_item">#9FCCFF</color>
     <color name="orange_Color">#F87400</color>
+    <color name="blue">#394CE1</color>
 </resources>

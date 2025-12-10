@@ -61,6 +61,7 @@ class SetCategoryFragment : BaseDialogFragment<FragmentSetCategoryBinding>(
         }
 
         binding.btnOK.setOnClickListener {
+            SharedPrefManager.putInt("currentCategory", currentTimeIndex)
             dismiss()
         }
     }
@@ -82,7 +83,7 @@ class SetCategoryFragment : BaseDialogFragment<FragmentSetCategoryBinding>(
             binding.tvSetTime.text = selectedItem
 
             val index = listData.indexOf(selectedItem)
-            SharedPrefManager.putInt("currentCategory", index)
+            currentTimeIndex = index
 
             popupWindow?.dismiss()
         }

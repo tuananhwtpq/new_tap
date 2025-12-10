@@ -6,6 +6,7 @@ import androidx.viewpager2.widget.ViewPager2
 import com.example.baseproject.adapters.IntroViewPagerAdapter
 import com.example.baseproject.bases.BaseActivity
 import com.example.baseproject.databinding.ActivityIntroBinding
+import com.example.baseproject.utils.gone
 
 class IntroActivity : BaseActivity<ActivityIntroBinding>(ActivityIntroBinding::inflate) {
 
@@ -28,22 +29,6 @@ class IntroActivity : BaseActivity<ActivityIntroBinding>(ActivityIntroBinding::i
     override fun initView() {
         binding.vpIntro.adapter = mAdapter
 
-        binding.btnNext.setOnClickListener {
-            when (binding.vpIntro.currentItem) {
-                0 -> {
-                    binding.vpIntro.currentItem = 1
-                }
-
-                1 -> {
-                    binding.vpIntro.currentItem = 2
-                }
-
-                2 -> {
-                    goToHome()
-                }
-            }
-        }
-
         val onPageChangeCallback: ViewPager2.OnPageChangeCallback =
             object : ViewPager2.OnPageChangeCallback() {
                 override fun onPageSelected(position: Int) {
@@ -51,16 +36,32 @@ class IntroActivity : BaseActivity<ActivityIntroBinding>(ActivityIntroBinding::i
                 }
             }
         binding.vpIntro.registerOnPageChangeCallback(onPageChangeCallback)
-        binding.dotIndicator.attachTo(binding.vpIntro)
-
     }
 
     override fun initActionView() {
         onBackPressedDispatcher.addCallback(this, onBackPressedCallback)
     }
 
-    private fun goToHome() {
-        startActivity(Intent(this@IntroActivity, MainActivity::class.java))
-        finish()
+    fun nextPage() {
+
+        mAdapter?.let {
+            if (binding.vpIntro.currentItem < it.itemCount - 1) {
+                binding.vpIntro.currentItem++
+            } else {
+                //showInterIntro {
+                val intent = Intent(this@IntroActivity, HomeActivity::class.java)
+                intent.flags = Intent.FLAG_ACTIVITY_CLEAR_TASK or Intent.FLAG_ACTIVITY_NEW_TASK
+                startActivity(intent)
+                finish()
+                //}
+            }
+        }
+
+
+    }
+
+    override fun onStop() {
+        super.onStop()
+        binding.vShowInterAds.gone()
     }
 }

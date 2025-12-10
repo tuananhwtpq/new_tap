@@ -50,6 +50,7 @@ class SetTimeFragment :
         }
 
         binding.btnApply.setOnClickListener {
+            SharedPrefManager.putInt("currentTime", currentTimeIndex)
             dismiss()
         }
     }
@@ -71,7 +72,7 @@ class SetTimeFragment :
             binding.tvSetTime.text = selectedItem
 
             val index = listData.indexOf(selectedItem)
-            SharedPrefManager.putInt("currentTime", index)
+            currentTimeIndex = index
 
             popupWindow?.dismiss()
         }

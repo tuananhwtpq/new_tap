@@ -3,7 +3,7 @@ package com.example.baseproject.fragments
 import android.content.Intent
 import android.os.Bundle
 import com.example.baseproject.activities.HomeActivity
-import com.example.baseproject.activities.Testing_2_Activity
+import com.example.baseproject.activities.MainActivity
 import com.example.baseproject.bases.BaseDialogFragment
 import com.example.baseproject.databinding.FragmentResultBinding
 
@@ -44,8 +44,8 @@ class ResultFragment : BaseDialogFragment<FragmentResultBinding>(FragmentResultB
 
         binding.layoutReplay.setOnClickListener {
 
-            if (activity is Testing_2_Activity) {
-                (activity as Testing_2_Activity).resetGame()
+            if (activity is MainActivity) {
+                (activity as MainActivity).replayGame()
                 dismiss()
             }
         }

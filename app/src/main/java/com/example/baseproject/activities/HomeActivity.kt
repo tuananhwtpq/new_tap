@@ -30,10 +30,19 @@ class HomeActivity : BaseActivity<ActivityHomeBinding>(ActivityHomeBinding::infl
             val setCategoryDialog = SetCategoryFragment.newInstance()
             setCategoryDialog.show(supportFragmentManager, SetCategoryFragment.TAG)
         }
+
+        binding.btnGuild.setOnClickListener {
+            val intent = Intent(this, GuildeActivity::class.java)
+            startActivity(intent)
+        }
+
+        binding.btnSetting.setOnClickListener {
+            startActivity(Intent(this, SettingActivity::class.java))
+        }
     }
 
     private fun navigateToMain() {
-        startActivity(Intent(this, Testing_2_Activity::class.java))
+        startActivity(Intent(this, MainActivity::class.java))
     }
 
 }

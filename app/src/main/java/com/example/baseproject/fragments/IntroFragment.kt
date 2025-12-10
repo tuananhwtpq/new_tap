@@ -2,6 +2,7 @@ package com.example.baseproject.fragments
 
 import com.bumptech.glide.Glide
 import com.example.baseproject.R
+import com.example.baseproject.activities.IntroActivity
 import com.example.baseproject.bases.BaseFragment
 import com.example.baseproject.databinding.FragmentIntroBinding
 
@@ -17,26 +18,45 @@ class IntroFragment : BaseFragment<FragmentIntroBinding>(FragmentIntroBinding::i
         }
     }
 
-    override fun initActionView() {}
+    override fun initActionView() {
+
+        binding.btnNext2.setOnClickListener {
+            (activity as? IntroActivity)?.nextPage()
+        }
+
+        binding.btnNext1.setOnClickListener {
+            (activity as? IntroActivity)?.nextPage()
+        }
+
+    }
 
     private fun fragmentPosition(position: Int) {
         when (position) {
             0 -> {
-                Glide.with(this).load(R.color.colorError).into(binding.ivIntro)
-                binding.tvTitle.text = getString(R.string.title_intro_1)
-                binding.tvMessage.text = getString(R.string.message_intro_1)
+                Glide.with(this).load(R.drawable.bg_intro_1).into(binding.ivIntro)
+                binding.tvBig.text = "PICK A LETTER"
+                binding.btnNext2.text = getString(R.string.next)
+                binding.btnNext1.text = getString(R.string.next)
+                binding.dotIndicator1.setImageResource(R.drawable.dot_1)
+                binding.dotIndicator2.setImageResource(R.drawable.dot_1)
             }
 
             1 -> {
-                Glide.with(this).load(R.color.colorSecondary).into(binding.ivIntro)
-                binding.tvTitle.text = getString(R.string.title_intro_2)
-                binding.tvMessage.text = getString(R.string.message_intro_2)
+                Glide.with(this).load(R.drawable.bg_intro_2).into(binding.ivIntro)
+                binding.tvBig.text = "Timer Starts"
+                binding.btnNext2.text = getString(R.string.next)
+                binding.btnNext1.text = getString(R.string.next)
+                binding.dotIndicator1.setImageResource(R.drawable.dot_2)
+                binding.dotIndicator2.setImageResource(R.drawable.dot_2)
             }
 
             else -> {
-                Glide.with(this).load(R.color.colorPrimary).into(binding.ivIntro)
-                binding.tvTitle.text = getString(R.string.title_intro_3)
-                binding.tvMessage.text = getString(R.string.message_intro_3)
+                Glide.with(this).load(R.drawable.bg_intro_3).into(binding.ivIntro)
+                binding.tvBig.text = "Say a Word"
+                binding.btnNext2.text = "Start"
+                binding.btnNext1.text = "Start"
+                binding.dotIndicator1.setImageResource(R.drawable.dot_3)
+                binding.dotIndicator2.setImageResource(R.drawable.dot_3)
             }
         }
     }

@@ -8,6 +8,27 @@
     android:background="@drawable/bg_home"
     tools:context=".activities.HomeActivity">
 
+    <ImageView
+        android:id="@+id/btnSetting"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:src="@drawable/setting_btn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/btnGuild"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="20dp"
+        android:src="@drawable/guild_btn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/layout_category"
         android:layout_width="wrap_content"
@@ -27,22 +48,22 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <com.example.baseproject.utils.StrokedTextView
+        <com.example.baseproject.utils.TextViewOutline
             android:id="@+id/tv_category"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="20dp"
+            android:layout_marginHorizontal="35dp"
             android:layout_marginBottom="38dp"
-            android:gravity="center"
             android:fontFamily="@font/grold_rounded_slim"
+            android:gravity="center"
             android:text="CATEGORY"
             android:textColor="@color/orange_Color"
             android:textSize="23sp"
             app:layout_constraintBottom_toBottomOf="@id/iv_category"
             app:layout_constraintEnd_toEndOf="@id/iv_category"
             app:layout_constraintStart_toStartOf="@id/iv_category"
-            app:strokeColor="@color/white"
-            app:strokeThickness="4dp" />
+            app:outlineColor="@color/white"
+            app:outlineSize="4dp" />
 
 
     </androidx.constraintlayout.widget.ConstraintLayout>
@@ -66,12 +87,11 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <com.example.baseproject.utils.StrokedTextView
+        <com.example.baseproject.utils.TextViewOutline
             android:id="@+id/tv_time"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="30dp"
-            android:layout_marginEnd="16dp"
             android:layout_marginBottom="23dp"
             android:fontFamily="@font/grold_rounded_slim"
             android:gravity="center"
@@ -81,8 +101,8 @@
             app:layout_constraintBottom_toBottomOf="@id/iv_time"
             app:layout_constraintEnd_toEndOf="@id/iv_time"
             app:layout_constraintStart_toStartOf="@id/iv_time"
-            app:strokeColor="@color/white"
-            app:strokeThickness="4dp" />
+            app:outlineColor="@color/white"
+            app:outlineSize="4dp" />
 
 
     </androidx.constraintlayout.widget.ConstraintLayout>

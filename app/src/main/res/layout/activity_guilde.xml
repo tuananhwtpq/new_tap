@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main"
+    android:paddingHorizontal="20dp"
+    tools:context=".activities.GuildeActivity">
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="8dp"
+        android:src="@drawable/ic_back_color"
+        app:layout_constraintBottom_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tvTitle" />
+
+    <ImageView
+        android:id="@+id/tvTitle"
+        android:layout_width="137dp"
+        android:layout_height="60dp"
+        android:src="@drawable/guilde_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="22dp"
+        android:clipToPadding="true"
+        android:paddingBottom="90dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.example.baseproject.utils.TextViewOutline
+                android:id="@+id/tv_first"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/grold_rounded_slim"
+                android:text="1. Choose Your Game Mode"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:outlineColor="@color/orange_Color"
+                app:outlineSize="2dp" />
+
+            <LinearLayout
+                android:id="@+id/layout_1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_first">
+
+
+                <ImageView
+                    android:id="@+id/tv_pear_1"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:layout_marginTop="4dp"
+                    android:src="@drawable/pear_png" />
+
+                <com.example.baseproject.utils.TextViewOutline
+                    android:id="@+id/tv_choose_your_limit"
+                    android:layout_width="340dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:fontFamily="@font/grold_rounded_slim"
+                    android:text="Choose your time limit — the shorter it is, the harder the challenge becomes."
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    app:outlineColor="@color/blue"
+                    app:outlineSize="2dp" />
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layout_1">
+
+                <ImageView
+                    android:id="@+id/tv_pear_2"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:layout_marginTop="4dp"
+                    android:src="@drawable/pear_png" />
+
+                <com.example.baseproject.utils.TextViewOutline
+                    android:id="@+id/pick_a_category"
+                    android:layout_width="340dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:fontFamily="@font/grold_rounded_slim"
+                    android:text="Pick a category — Sports, Animals, Flowers, Clothing, Holidays, and more."
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    app:outlineColor="@color/blue"
+                    app:outlineSize="2dp" />
+
+
+            </LinearLayout>
+
+
+            <ImageView
+                android:id="@+id/img_clock"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="56dp"
+                android:layout_marginTop="20dp"
+                android:src="@drawable/clock_guilde_bg"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layout_2" />
+
+            <ImageView
+                android:id="@+id/img_category"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginTop="22dp"
+                android:layout_marginEnd="56dp"
+                android:src="@drawable/category_guilde_bg"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layout_2" />
+
+
+            <com.example.baseproject.utils.TextViewOutline
+                android:id="@+id/tv_second"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:fontFamily="@font/grold_rounded_slim"
+                android:text="2. Start The Game"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/img_category"
+                app:outlineColor="@color/orange_Color"
+                app:outlineSize="2dp" />
+
+            <LinearLayout
+                android:id="@+id/layout_3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_second">
+
+                <ImageView
+                    android:id="@+id/tv_pear_3"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:src="@drawable/pear_png"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_second" />
+
+                <com.example.baseproject.utils.TextViewOutline
+                    android:id="@+id/tv_circular_wheel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:fontFamily="@font/grold_rounded_slim"
+                    android:text="A circular wheel of letters will appear."
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_pear_3"
+                    app:layout_constraintStart_toEndOf="@id/tv_pear_3"
+                    app:layout_constraintTop_toTopOf="@id/tv_pear_3"
+                    app:outlineColor="@color/blue"
+                    app:outlineSize="2dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layout_3">
+
+
+                <ImageView
+                    android:id="@+id/tv_pear_4"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:src="@drawable/pear_png" />
+
+                <com.example.baseproject.utils.TextViewOutline
+                    android:id="@+id/tv_tap"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:fontFamily="@font/grold_rounded_slim"
+                    android:text="Tap any letter to begin."
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    app:outlineColor="@color/blue"
+                    app:outlineSize="2dp" />
+
+            </LinearLayout>
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/tv_pear_4"-->
+            <!--                android:layout_width="19dp"-->
+            <!--                android:layout_height="19dp"-->
+            <!--                android:layout_marginTop="12dp"-->
+            <!--                android:src="@drawable/pear_png"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/layout_3" />-->
+
+            <!--            <com.example.baseproject.utils.TextViewOutline-->
+            <!--                android:id="@+id/tv_tap"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginStart="8dp"-->
+            <!--                android:fontFamily="@font/grold_rounded_slim"-->
+            <!--                android:text="Tap any letter to begin."-->
+            <!--                android:textColor="@color/white"-->
+            <!--                android:textSize="16sp"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@id/tv_pear_4"-->
+            <!--                app:layout_constraintStart_toEndOf="@id/tv_pear_4"-->
+            <!--                app:layout_constraintTop_toTopOf="@id/tv_pear_4"-->
+            <!--                app:outlineColor="@color/blue"-->
+            <!--                app:outlineSize="2dp" />-->
+
+            <ImageView
+                android:id="@+id/img_wheel"
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="20dp"
+                android:src="@drawable/wheel_png"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layout_4" />
+
+            <com.example.baseproject.utils.TextViewOutline
+                android:id="@+id/tv_third"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:fontFamily="@font/grold_rounded_slim"
+                android:text="3. Say A Word Starting With That Letter"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/img_wheel"
+                app:outlineColor="@color/orange_Color"
+                app:outlineSize="2dp" />
+
+            <LinearLayout
+                android:id="@+id/layout_5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_third">
+
+                <ImageView
+                    android:id="@+id/tv_pear_5"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:layout_marginTop="4dp"
+                    android:src="@drawable/pear_png"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_third" />
+
+                <com.example.baseproject.utils.TextViewOutline
+                    android:id="@+id/base_on_the"
+                    android:layout_width="340dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:fontFamily="@font/grold_rounded_slim"
+                    android:text="Based on the category you selected, say a word that starts with the chosen letter."
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    app:outlineColor="@color/blue"
+                    app:outlineSize="2dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layout_5">
+
+                <ImageView
+                    android:id="@+id/tv_pear_6"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:layout_marginTop="4dp"
+                    android:src="@drawable/pear_png"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/layout_5" />
+
+                <com.example.baseproject.utils.TextViewOutline
+                    android:id="@+id/while_you_think"
+                    android:layout_width="340dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:fontFamily="@font/grold_rounded_slim"
+                    android:text="While you think, the timer counts down, so be quick!"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    app:outlineColor="@color/blue"
+                    app:outlineSize="2dp" />
+
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <ImageView
+        android:id="@+id/half_circle"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="-18dp"
+        android:src="@drawable/bottom_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

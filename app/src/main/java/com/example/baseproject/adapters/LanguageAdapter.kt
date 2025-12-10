@@ -4,7 +4,6 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.view.LayoutInflater
 import android.view.ViewGroup
-import androidx.core.content.res.ResourcesCompat
 import androidx.recyclerview.widget.RecyclerView
 import com.example.baseproject.R
 import com.example.baseproject.databinding.ItemLanguageBinding
@@ -42,13 +41,13 @@ class LanguageAdapter(
         if (selectedLanguage == language) {
             holder.binding.layoutRoot.setBackgroundResource(R.drawable.bg_language_selected)
             holder.binding.ivRadio.setImageResource(R.drawable.ic_checked_language)
-            holder.binding.languageName.typeface =
-                ResourcesCompat.getFont(context, R.font.nunito_sans_semi_bold)
+//            holder.binding.languageName.typeface =
+//                ResourcesCompat.getFont(context, R.font.nunito_sans_semi_bold)
         } else {
             holder.binding.layoutRoot.setBackgroundResource(R.drawable.bg_language_unselected)
             holder.binding.ivRadio.setImageResource(R.drawable.ic_unchecked_language)
-            holder.binding.languageName.typeface =
-                ResourcesCompat.getFont(context, R.font.nunito_sans_regular)
+//            holder.binding.languageName.typeface =
+//                ResourcesCompat.getFont(context, R.font.nunito_sans_regular)
         }
 
         holder.binding.ivLanguage.setImageResource(language.img)
