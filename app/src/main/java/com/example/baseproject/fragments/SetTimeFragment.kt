@@ -53,6 +53,8 @@ class SetTimeFragment :
             SharedPrefManager.putInt("currentTime", currentTimeIndex)
             dismiss()
         }
+
+        binding.tvTitle.isSelected = true
     }
 
     fun toggleDropdown() {

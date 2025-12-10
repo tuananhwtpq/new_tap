@@ -6,6 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_main"
+    android:layoutDirection="ltr"
     tools:context=".activities.MainActivity">
 
 
@@ -81,14 +82,17 @@
 
         <com.example.baseproject.utils.TextViewOutline
             android:id="@+id/tv_tap"
-            android:layout_width="0dp"
+            android:layout_width="45dp"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="24dp"
             android:layout_marginStart="4dp"
             android:layout_marginEnd="4dp"
             android:fontFamily="@font/grold_rounded_slim"
             android:gravity="center"
-            android:text="GO"
+            android:text="@string/go"
+            android:singleLine="true"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:ellipsize="marquee"
             android:textColor="@color/white"
             android:textSize="24sp"
             android:textStyle="bold"
@@ -110,36 +114,12 @@
         android:background="@drawable/apply_bg"
         android:fontFamily="@font/grold_rounded_slim"
         android:gravity="center"
-        android:text="RESET"
+        android:text="@string/reset"
         android:textColor="@color/white"
         android:textSize="30sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
-
-    <!--    <LinearLayout-->
-    <!--        android:id="@+id/btnReset"-->
-    <!--        android:layout_width="305dp"-->
-    <!--        android:layout_height="70dp"-->
-    <!--        android:layout_marginBottom="76dp"-->
-    <!--        android:background="@drawable/white_rounded_bg"-->
-    <!--        android:gravity="center"-->
-    <!--        android:orientation="vertical"-->
-    <!--        android:padding="9dp"-->
-    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
-    <!--        app:layout_constraintEnd_toEndOf="parent"-->
-    <!--        app:layout_constraintStart_toStartOf="parent">-->
-
-    <!--        <TextView-->
-    <!--            android:layout_width="match_parent"-->
-    <!--            android:layout_height="wrap_content"-->
-    <!--            android:background="@drawable/test_3"-->
-    <!--            android:fontFamily="@font/grold_rounded_slim"-->
-    <!--            android:gravity="center"-->
-    <!--            android:text="RESET"-->
-    <!--            android:textColor="@color/white"-->
-    <!--            android:textSize="24sp" />-->
-    <!--    </LinearLayout>-->
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>

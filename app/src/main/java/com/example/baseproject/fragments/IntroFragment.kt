@@ -34,7 +34,7 @@ class IntroFragment : BaseFragment<FragmentIntroBinding>(FragmentIntroBinding::i
         when (position) {
             0 -> {
                 Glide.with(this).load(R.drawable.bg_intro_1).into(binding.ivIntro)
-                binding.tvBig.text = "PICK A LETTER"
+                binding.tvBig.text = getString(R.string.pick_a_letter)
                 binding.btnNext2.text = getString(R.string.next)
                 binding.btnNext1.text = getString(R.string.next)
                 binding.dotIndicator1.setImageResource(R.drawable.dot_1)
@@ -43,7 +43,7 @@ class IntroFragment : BaseFragment<FragmentIntroBinding>(FragmentIntroBinding::i
 
             1 -> {
                 Glide.with(this).load(R.drawable.bg_intro_2).into(binding.ivIntro)
-                binding.tvBig.text = "Timer Starts"
+                binding.tvBig.text = getString(R.string.timer_starts)
                 binding.btnNext2.text = getString(R.string.next)
                 binding.btnNext1.text = getString(R.string.next)
                 binding.dotIndicator1.setImageResource(R.drawable.dot_2)
@@ -52,9 +52,9 @@ class IntroFragment : BaseFragment<FragmentIntroBinding>(FragmentIntroBinding::i
 
             else -> {
                 Glide.with(this).load(R.drawable.bg_intro_3).into(binding.ivIntro)
-                binding.tvBig.text = "Say a Word"
-                binding.btnNext2.text = "Start"
-                binding.btnNext1.text = "Start"
+                binding.tvBig.text = getString(R.string.say_a_word)
+                binding.btnNext2.text = getString(R.string.start)
+                binding.btnNext1.text = getString(R.string.start)
                 binding.dotIndicator1.setImageResource(R.drawable.dot_3)
                 binding.dotIndicator2.setImageResource(R.drawable.dot_3)
             }

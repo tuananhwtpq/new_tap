@@ -6,7 +6,7 @@
     <string name="facebook_client_token" translatable="false"></string>
     <string name="rating_email" translatable="false"></string>
 
-    <string name="language">Language</string>
+    <string name="language">LANGUAGE</string>
     <string name="english">English</string>
     <string name="hindi">Hindi</string>
     <string name="spanish">Spanish</string>
@@ -20,9 +20,9 @@
     <string name="italian">Italian</string>
     <string name="korean">Korean</string>
     <string name="please_select_language">Please select language first.</string>
-    <string name="next">Next</string>
+    <string name="next">NEXT</string>
     <string name="no_email_client_installed">No email client installed</string>
-    <string name="start">Start</string>
+    <string name="start">START</string>
     <string name="please_select_language_first">Please select language first!</string>
 
 
@@ -35,6 +35,44 @@
     <string name="message_intro_3">Create animation by drawing a line with your finger.</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="guide">GUIDE</string>
+    <string name="_1_choose_your_game_mode">1. Choose Your Game Mode</string>
+    <string name="choose_your_time_limit_the_shorter_it_is_the_harder_the_challenge_becomes">Choose your time limit — the shorter it is, the harder the challenge becomes.</string>
+    <string name="pick_a_category_sports_animals_flowers_clothing_holidays_and_more">Pick a category — Sports, Animals, Flowers, Clothing, Holidays, and more.</string>
+    <string name="_2_start_the_game">2. Start The Game</string>
+    <string name="a_circular_wheel_of_letters_will_appear">A circular wheel of letters will appear.</string>
+    <string name="tap_any_letter_to_begin">Tap any letter to begin.</string>
+    <string name="_3_say_a_word_starting_with_that_letter">3. Say A Word Starting With That Letter</string>
+    <string name="based_on_the_category_you_selected_say_a_word_that_starts_with_the_chosen_letter">Based on the category you selected, say a word that starts with the chosen letter.</string>
+    <string name="while_you_think_the_timer_counts_down_so_be_quick">While you think, the timer counts down, so be quick!</string>
+    <string name="time">TIME</string>
+    <string name="category">CATEGORY</string>
+    <string name="go">GO</string>
+    <string name="tap">TAP</string>
+    <string name="pick_a_letter">PICK A LETTER</string>
+    <string name="timer_starts">Timer Starts</string>
+    <string name="say_a_word">Say a Word</string>
+    <string name="you_won">You Won!</string>
+    <string name="you_lost">You Lost!</string>
+    <string name="sport">Sport</string>
+    <string name="animals">Animals</string>
+    <string name="flowers">Flowers</string>
+    <string name="clothing_items">Clothing Items</string>
+    <string name="type_of_dance">Type of Dance</string>
+    <string name="vegetables">Vegetables</string>
+    <string name="holidays">Holidays</string>
+    <string name="reset">RESET</string>
+    <string name="setting">SETTING</string>
+    <string name="share_app">Share App</string>
+    <string name="feedback">Feedback</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="this_action_can_contain_ads">This action can contain ads</string>
+    <string name="result">RESULT</string>
+    <string name="home">HOME</string>
+    <string name="replay">REPLAY</string>
+    <string name="ok">OK</string>
+    <string name="set_time">SET TIME</string>
+    <string name="apply">APPLY</string>
 
 
 </resources>

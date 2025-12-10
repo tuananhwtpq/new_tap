@@ -7,6 +7,7 @@
     android:layout_height="match_parent"
     android:background="@drawable/bg_main"
     android:paddingHorizontal="20dp"
+    android:layoutDirection="ltr"
     tools:context=".activities.GuildeActivity">
 
     <ImageView
@@ -19,14 +20,21 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@id/tvTitle" />
 
-    <ImageView
+    <com.example.baseproject.utils.TextViewOutline
         android:id="@+id/tvTitle"
-        android:layout_width="137dp"
-        android:layout_height="60dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/grold_rounded_slim"
         android:src="@drawable/guilde_bg"
+        android:text="@string/guide"
+        android:textColor="@color/white"
+        android:textSize="50sp"
+        android:layout_marginTop="8dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:outlineColor="@color/blue"
+        app:outlineSize="4sp" />
 
     <androidx.core.widget.NestedScrollView
         android:id="@+id/scroll_view"
@@ -49,7 +57,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/grold_rounded_slim"
-                android:text="1. Choose Your Game Mode"
+                android:text="@string/_1_choose_your_game_mode"
                 android:textColor="@color/white"
                 android:textSize="24sp"
                 android:textStyle="bold"
@@ -68,7 +76,6 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/tv_first">
 
-
                 <ImageView
                     android:id="@+id/tv_pear_1"
                     android:layout_width="19dp"
@@ -82,7 +89,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
                     android:fontFamily="@font/grold_rounded_slim"
-                    android:text="Choose your time limit — the shorter it is, the harder the challenge becomes."
+                    android:text="@string/choose_your_time_limit_the_shorter_it_is_the_harder_the_challenge_becomes"
                     android:textColor="@color/white"
                     android:textSize="16sp"
                     app:outlineColor="@color/blue"
@@ -114,7 +121,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
                     android:fontFamily="@font/grold_rounded_slim"
-                    android:text="Pick a category — Sports, Animals, Flowers, Clothing, Holidays, and more."
+                    android:text="@string/pick_a_category_sports_animals_flowers_clothing_holidays_and_more"
                     android:textColor="@color/white"
                     android:textSize="16sp"
                     app:outlineColor="@color/blue"
@@ -151,7 +158,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="30dp"
                 android:fontFamily="@font/grold_rounded_slim"
-                android:text="2. Start The Game"
+                android:text="@string/_2_start_the_game"
                 android:textColor="@color/white"
                 android:textSize="24sp"
                 android:textStyle="bold"
@@ -185,7 +192,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
                     android:fontFamily="@font/grold_rounded_slim"
-                    android:text="A circular wheel of letters will appear."
+                    android:text="@string/a_circular_wheel_of_letters_will_appear"
                     android:textColor="@color/white"
                     android:textSize="16sp"
                     app:layout_constraintBottom_toBottomOf="@id/tv_pear_3"
@@ -219,7 +226,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
                     android:fontFamily="@font/grold_rounded_slim"
-                    android:text="Tap any letter to begin."
+                    android:text="@string/tap_any_letter_to_begin"
                     android:textColor="@color/white"
                     android:textSize="16sp"
                     app:outlineColor="@color/blue"
@@ -267,7 +274,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="30dp"
                 android:fontFamily="@font/grold_rounded_slim"
-                android:text="3. Say A Word Starting With That Letter"
+                android:text="@string/_3_say_a_word_starting_with_that_letter"
                 android:textColor="@color/white"
                 android:textSize="24sp"
                 android:textStyle="bold"
@@ -301,7 +308,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
                     android:fontFamily="@font/grold_rounded_slim"
-                    android:text="Based on the category you selected, say a word that starts with the chosen letter."
+                    android:text="@string/based_on_the_category_you_selected_say_a_word_that_starts_with_the_chosen_letter"
                     android:textColor="@color/white"
                     android:textSize="16sp"
                     app:outlineColor="@color/blue"
@@ -334,7 +341,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
                     android:fontFamily="@font/grold_rounded_slim"
-                    android:text="While you think, the timer counts down, so be quick!"
+                    android:text="@string/while_you_think_the_timer_counts_down_so_be_quick"
                     android:textColor="@color/white"
                     android:textSize="16sp"
                     app:outlineColor="@color/blue"

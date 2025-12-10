@@ -24,15 +24,30 @@
             android:layout_marginStart="20dp"
             android:src="@drawable/ic_back_color" />
 
-        <ImageView
-            android:id="@+id/tvTitle"
-            android:layout_width="196dp"
-            android:layout_height="48dp"
+        <com.example.baseproject.utils.TextViewOutline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
             android:layout_alignWithParentIfMissing="true"
             android:layout_centerVertical="true"
             android:layout_marginStart="20dp"
             android:layout_toEndOf="@id/ivBack"
-            android:src="@drawable/language_text" />
+            android:fontFamily="@font/grold_rounded_slim"
+            android:text="@string/language"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            app:outlineColor="@color/blue"
+            app:outlineSize="4dp" />
+
+
+        <!--        <ImageView-->
+        <!--            android:id="@+id/tvTitle"-->
+        <!--            android:layout_width="196dp"-->
+        <!--            android:layout_height="48dp"-->
+        <!--            android:layout_alignWithParentIfMissing="true"-->
+        <!--            android:layout_centerVertical="true"-->
+        <!--            android:layout_marginStart="20dp"-->
+        <!--            android:layout_toEndOf="@id/ivBack"-->
+        <!--            android:src="@drawable/language_text" />-->
 
         <androidx.appcompat.widget.AppCompatImageView
             android:id="@+id/ivDone"

@@ -39,6 +39,9 @@ class HomeActivity : BaseActivity<ActivityHomeBinding>(ActivityHomeBinding::infl
         binding.btnSetting.setOnClickListener {
             startActivity(Intent(this, SettingActivity::class.java))
         }
+
+        binding.tvTime.isSelected = true
+        binding.tvCategory.isSelected = true
     }
 
     private fun navigateToMain() {

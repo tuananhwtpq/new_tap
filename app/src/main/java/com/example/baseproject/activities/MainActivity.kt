@@ -27,8 +27,6 @@ class MainActivity : BaseActivity<ActivityMainBinding>(ActivityMainBinding::infl
     private var currentAnimator: ValueAnimator? = null
     private var isGameFinished: Boolean = false
 
-    private var isWin: Boolean = false
-
     val alphabet = listOf(
         "A",
         "B",
@@ -88,7 +86,7 @@ class MainActivity : BaseActivity<ActivityMainBinding>(ActivityMainBinding::infl
 
         binding.tvTap.setOnClickListener {
             if (it.isSelected) return@setOnClickListener
-            binding.tvTap.text = "TAP"
+            binding.tvTap.text = getString(R.string.tap)
             it.isSelected = true
             val duration = getDurationInMillis()
             loadProgress(duration, binding.progressCircular)
@@ -98,7 +96,6 @@ class MainActivity : BaseActivity<ActivityMainBinding>(ActivityMainBinding::infl
             val intent = Intent(this, GuildeActivity::class.java)
             startActivity(intent)
         }
-
     }
 
     private fun setupCircularAlphabet() {
@@ -166,7 +163,7 @@ class MainActivity : BaseActivity<ActivityMainBinding>(ActivityMainBinding::infl
 
     private fun loadProgress(duration: Long, progressBar: CircularProgressView) {
         binding.progressCircular.visible()
-        binding.tvTap.text = "TAP"
+        binding.tvTap.text = getString(R.string.tap)
         binding.tvTap.isSelected = true
         currentAnimator?.removeAllListeners()
         currentAnimator?.cancel()
@@ -249,7 +246,7 @@ class MainActivity : BaseActivity<ActivityMainBinding>(ActivityMainBinding::infl
 
         val defaultColor = ContextCompat.getColor(this, R.color.mainTextColor)
 
-        binding.tvTap.text = "GO"
+        binding.tvTap.text = getString(R.string.go)
         binding.tvTap.isSelected = false
 
         textViews.forEach { view ->
@@ -257,9 +254,6 @@ class MainActivity : BaseActivity<ActivityMainBinding>(ActivityMainBinding::infl
             view.setBackgroundResource(R.drawable.bg_soft_shadow_letter)
             view.setTextColor(defaultColor)
         }
-
-//        val duration = getDurationInMillis()
-//        loadProgress(duration, binding.progressCircular)
     }
 
     fun replayGame() {
@@ -270,7 +264,7 @@ class MainActivity : BaseActivity<ActivityMainBinding>(ActivityMainBinding::infl
 
         val defaultColor = ContextCompat.getColor(this, R.color.mainTextColor)
 
-        binding.tvTap.text = "GO"
+        binding.tvTap.text = getString(R.string.go)
         binding.tvTap.isSelected = false
 
         textViews.forEach { view ->

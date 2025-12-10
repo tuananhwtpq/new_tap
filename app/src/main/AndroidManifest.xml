@@ -24,7 +24,13 @@
             android:exported="false" />
         <activity
             android:name=".activities.HomeActivity"
-            android:exported="false">
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
 
         </activity>
         <activity
@@ -32,6 +38,7 @@
             android:configChanges="uiMode"
             android:exported="false"
             android:screenOrientation="portrait">
+
         </activity>
         <activity
             android:name=".activities.IntroActivity"
@@ -47,14 +54,8 @@
         <activity
             android:name=".activities.SplashActivity"
             android:configChanges="uiMode"
-            android:exported="true"
+            android:exported="false"
             android:screenOrientation="portrait">
-
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
 
         </activity>
 

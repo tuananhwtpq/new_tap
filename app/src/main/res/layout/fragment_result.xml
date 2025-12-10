@@ -3,6 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
+    android:layoutDirection="ltr"
     android:layout_height="wrap_content"
     tools:context=".fragments.ResultFragment">
 
@@ -52,7 +53,7 @@
                 android:background="@drawable/purple_bg"
                 android:fontFamily="@font/grold_rounded_slim"
                 android:gravity="center"
-                android:text="HOME"
+                android:text="@string/home"
                 android:textColor="@color/white"
                 android:textSize="24sp" />
 
@@ -114,7 +115,7 @@
                 android:background="@drawable/yellow_bg"
                 android:fontFamily="@font/grold_rounded_slim"
                 android:gravity="center"
-                android:text="REPLAY"
+                android:text="@string/replay"
                 android:textColor="@color/white"
                 android:textSize="24sp" />
 
@@ -122,16 +123,22 @@
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
-    <ImageView
+    <com.example.baseproject.utils.TextViewOutline
         android:id="@+id/tv_title"
-        android:layout_width="242dp"
-        android:layout_height="100dp"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
         android:elevation="12dp"
-        android:src="@drawable/result_bg"
+        android:fontFamily="@font/grold_rounded_slim"
+        android:text="@string/result"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="60sp"
         app:layout_constraintBottom_toTopOf="@id/layout_total"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@id/layout_total" />
+        app:layout_constraintTop_toTopOf="@id/layout_total"
+        app:outlineColor="@color/blue"
+        app:outlineSize="4sp" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -23,13 +23,7 @@ class SetCategoryFragment : BaseDialogFragment<FragmentSetCategoryBinding>(
     private var currentTimeIndex: Int = 0
 
     val listData = listOf(
-        "Sport",
-        "Animals",
-        "Flowers",
-        "Clothing Items",
-        "Type of Dance",
-        "Vegetables",
-        "Holidays"
+        "Sport", "Animals", "Flowers", "Clothing Items", "Type of Dance", "Vegetables", "Holidays"
     )
 
     companion object {
@@ -64,6 +58,8 @@ class SetCategoryFragment : BaseDialogFragment<FragmentSetCategoryBinding>(
             SharedPrefManager.putInt("currentCategory", currentTimeIndex)
             dismiss()
         }
+
+        binding.tvTitle.isSelected = true
     }
 
     fun toggleDropdown() {

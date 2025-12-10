@@ -3,6 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
+    android:layoutDirection="ltr"
     android:layout_height="wrap_content"
     tools:context=".fragments.SetTimeFragment">
 
@@ -65,12 +66,21 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="@id/layout_total" />
 
-    <ImageView
+    <com.example.baseproject.utils.TextViewOutline
         android:id="@+id/tv_title"
-        android:layout_width="242dp"
-        android:layout_height="100dp"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
         android:elevation="12dp"
-        android:src="@drawable/bg_settime_text"
+        android:text="@string/set_time"
+        android:singleLine="true"
+        android:gravity="center"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:ellipsize="marquee"
+        android:fontFamily="@font/grold_rounded_slim"
+        android:textSize="60sp"
+        android:textColor="@color/white"
+        app:outlineSize="4dp"
+        app:outlineColor="@color/blue"
         app:layout_constraintBottom_toTopOf="@id/layout_total"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -86,7 +96,7 @@
         android:background="@drawable/apply_bg"
         android:fontFamily="@font/grold_rounded_slim"
         android:gravity="center"
-        android:text="APPLY"
+        android:text="@string/apply"
         android:textColor="@color/white"
         android:textSize="24sp"
         app:layout_constraintBottom_toBottomOf="@id/layout_total"

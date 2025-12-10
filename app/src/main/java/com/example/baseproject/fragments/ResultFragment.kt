@@ -2,6 +2,7 @@ package com.example.baseproject.fragments
 
 import android.content.Intent
 import android.os.Bundle
+import com.example.baseproject.R
 import com.example.baseproject.activities.HomeActivity
 import com.example.baseproject.activities.MainActivity
 import com.example.baseproject.bases.BaseDialogFragment
@@ -31,7 +32,8 @@ class ResultFragment : BaseDialogFragment<FragmentResultBinding>(FragmentResultB
         isWin = arguments?.getBoolean("isWin")
 
         isWin?.let {
-            binding.tvResult.text = if (it) "You Won!" else "You Lost!"
+            binding.tvResult.text =
+                if (it) getString(R.string.you_won) else getString(R.string.you_lost)
         }
 
     }
